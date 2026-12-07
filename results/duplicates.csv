@@ -1,0 +1,8 @@
+﻿table,total_rows,unique_ids,null_ids,duplicates,duplicate_percent
+orders,136006,136006,0,0,0.0
+product,5,5,0,0,0.0
+product_periods,4,4,0,0,0.0
+product_trial,1,1,0,0,0.0
+subscribe,69968,69968,0,0,0.0
+transactions,124863,124863,0,0,0.0
+users,1844880,1844880,0,0,0.0

@@ -1,0 +1,12 @@
+﻿relation,total_rows,filled_keys,null_keys,matched,unmatched,match_percent
+orders.user_id -> users.id,136006,136006,0,136006,0,100.0
+orders.product_id -> product.id,136006,136006,0,136006,0,100.0
+orders.period_id -> product_periods.id,136006,135802,204,135802,0,100.0
+subscribe.user_id -> users.id,69968,69968,0,69968,0,100.0
+subscribe.product_id -> product.id,69968,69968,0,69968,0,100.0
+subscribe.order_id -> orders.id,69968,69968,0,69968,0,100.0
+subscribe.next_product_id -> product.id,69968,184,69784,184,0,100.0
+subscribe.next_period_id -> product_periods.id,69968,182,69786,182,0,100.0
+transactions.order_id -> orders.id,124863,124863,0,124863,0,100.0
+product_trial.product_id -> product.id,1,1,0,1,0,100.0
+users.referrer_user_id -> users.id,1844880,581,1844299,581,0,100.0

@@ -1,0 +1,9 @@
+﻿error_category,errors_count,percent,archives_count
+DNS error,11068411,58.6797,785
+Network exception,3259704,17.2815,898
+Other errors,2491204,13.2072,922
+API error,1479392,7.8431,915
+Connection reset,396447,2.1018,641
+Connection timeout,139918,0.7418,805
+Connection refused,26840,0.1423,112
+Authentication error,504,0.0027,96

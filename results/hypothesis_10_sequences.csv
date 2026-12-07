@@ -1,0 +1,10 @@
+﻿action,next_error,count
+Попытка подключения,Network exception,270858
+Попытка подключения,Other errors,48885
+Повторное подключение,API error,3522
+Попытка подключения,Connection reset,3169
+Попытка подключения,API error,2923
+Попытка подключения,Connection refused,1482
+Повторное подключение,Other errors,1077
+Повторное подключение,Network exception,690
+Попытка подключения,Connection timeout,141
